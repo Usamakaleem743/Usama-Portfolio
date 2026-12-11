@@ -51,7 +51,7 @@ export default function Home() {
       </section>
 
       <section id="about" className="mx-auto max-w-6xl scroll-mt-20 px-6 py-24">
-        <SectionTitle eyebrow="About" title="Full stack, from database to deployment" />
+        <SectionTitle eyebrow="About" title="AI agents on a full stack foundation" />
         <div className="grid gap-10 md:grid-cols-5">
           <div className="space-y-5 text-lg leading-relaxed md:col-span-3">
             {profile.about.map((p) => (
@@ -147,7 +147,7 @@ export default function Home() {
         <div className="card glow relative overflow-hidden rounded-3xl p-10 text-center md:p-16">
           <div className="absolute -top-24 left-1/2 h-64 w-[600px] -translate-x-1/2 rounded-full bg-cyan-500/10 blur-3xl" />
           <h2 className="relative text-3xl font-bold text-white md:text-5xl">Let&apos;s build something together</h2>
-          <p className="relative mx-auto mt-4 max-w-xl text-slate-400">I&apos;m open to full stack and software engineering roles: on-site, hybrid or remote. The quickest way to reach me is email or LinkedIn.</p>
+          <p className="relative mx-auto mt-4 max-w-xl text-slate-400">I&apos;m open to AI engineering, software engineering and full stack roles: on-site, hybrid or remote. The quickest way to reach me is email or LinkedIn.</p>
           <div className="relative mt-8 flex flex-wrap justify-center gap-4">
             <a href={`mailto:${profile.email}`} className="inline-flex items-center gap-2 rounded-lg bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition hover:bg-cyan-300"><Mail size={18} /> {profile.email}</a>
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3 font-semibold text-white transition hover:bg-white/5"><LinkedinIcon /> LinkedIn</a>

@@ -1,60 +1,66 @@
 export const profile = {
   name: "Usama Kaleem",
-  title: "AWS Certified Full Stack Engineer",
-  tagline: "I build production SaaS platforms end to end with Python, Django, React and TypeScript.",
+  title: "AI Engineer | AWS Certified",
+  tagline: "I build AI agents, LLM-powered automation and production SaaS platforms with Python, Django, React and TypeScript.",
   location: "Lahore, Pakistan",
   availability: "Open to on-site, hybrid and remote roles",
   email: "usamakaleem322@gmail.com",
   linkedin: "https://www.linkedin.com/in/usama-kaleem-318396240",
-  cv: "/Usama_Kaleem_Full_Stack_Engineer_CV.pdf",
+  cv: "/Usama_Kaleem_AI_Engineer_CV.pdf",
   about: [
-    "I'm a full stack engineer with 4 years of experience building production SaaS platforms, from multi-tenant database design and REST APIs to React frontends and Dockerised deployments on AWS.",
-    "Across my roles I've worked on CRM and project-management platforms, workforce rostering for the mining sector, task governance with enterprise SSO and HR systems. I also add AI-powered features to products by integrating the OpenAI and Anthropic APIs.",
+    "I'm an AI Engineer with 4 years of experience building production AI agents, LLM-powered automation and multi-tenant SaaS platforms with Python, Django, React and TypeScript on AWS.",
+    "I built Sunset's codebase-aware Planning Agent, which turns client requirements into reviewed, dependency-ordered build tickets with Claude, OpenAI and RAG, and worked on Nocturne, an agentic pipeline that codes those tickets, opens GitHub pull requests, runs AI review and deploys to AWS.",
+    "Across my roles with Australian clients I've also built a CRM and project-management platform, a workforce roster system for a mining operator, a task-governance platform with Entra ID SSO and HR systems.",
   ],
   stats: [
     { value: "4", label: "Years building production software" },
     { value: "5", label: "Platforms delivered or contributed to" },
-    { value: "14", label: "Domain apps in my largest codebase" },
+    { value: "2", label: "AI agents built or worked on" },
     { value: "AWS", label: "Certified Cloud Practitioner" },
   ],
 };
 
 export const skills = [
+  { group: "AI & LLMs", items: ["Anthropic Claude API (Sonnet)", "OpenAI API (GPT-4o)", "Embeddings", "OpenAI Vector Stores", "RAG", "Structured JSON output", "Prompt engineering"] },
+  { group: "Agents & Automation", items: ["AI agents", "Strands Agents", "Cursor cloud agents", "AI gateway (routing, fallback, cost logging)", "GitHub App & webhooks"] },
   { group: "Backend", items: ["Python", "Django", "Django REST Framework", "Django Channels", "Celery", "Node.js"] },
   { group: "Frontend & Mobile", items: ["React 19", "Next.js 15", "TypeScript", "React Native", "TanStack Query", "Redux Toolkit", "MUI", "Tailwind CSS"] },
   { group: "Data", items: ["PostgreSQL", "django-tenants", "MySQL", "MongoDB", "Redis", "Prisma"] },
   { group: "Cloud & DevOps", items: ["AWS (EC2, S3, IAM)", "Docker", "Nginx", "Gunicorn", "CI/CD", "GitHub Webhooks"] },
   { group: "Architecture & Security", items: ["Multi-tenant SaaS", "REST APIs", "WebSockets", "RBAC", "JWT", "SSO (Entra ID)", "OAuth"] },
-  { group: "AI", items: ["OpenAI API", "Anthropic API", "Claude", "ChatGPT", "Gemini", "Cursor", "GitHub Copilot", "Lovable"] },
+  { group: "AI Tools", items: ["Claude Code", "Cursor", "GitHub Copilot", "ChatGPT", "Gemini", "DeepSeek", "Lovable"] },
 ];
 
 export const experience = [
   {
-    role: "Full Stack Engineer",
+    role: "AI Software Engineer",
     company: "Horizon Digital",
     place: "Perth, Australia (Remote)",
     period: "Nov 2023 - Present",
     points: [
-      "Lead developer on Sunset, a multi-tenant SaaS CRM and project-management platform, authoring the majority of commits across a 400,000-line, 2,200-file codebase.",
-      "Designed PostgreSQL schema-per-tenant multi-tenancy with django-tenants and a service-layered Django architecture across 14 domain apps.",
-      "Delivered real-time and background processing with Django Channels and Celery/Redis, plus AWS S3, SendGrid and Xero integrations.",
+      "Built the Planning Agent (LOOP) end to end in Django and React: it drafts a 5-section project blueprint, asks clarifying questions and generates build-ready tickets with acceptance criteria, dependency order and risk tier.",
+      "Made planning codebase-aware: GitHub repositories and client documents are indexed into an OpenAI vector store and searched with file_search (RAG), so the AI plans against the real code.",
+      "Added AI quality gates before tickets reach the board: a scope coverage check, a ticket consistency check and a planning chat that answers questions and flags gaps.",
+      "Worked on Nocturne, the dev-automation agent that takes planned tickets through coding, pull requests, AI review and deployment; contributed the GitHub service for file retrieval and the codebase context it uses.",
+      "Built core features of Sunset, a multi-tenant SaaS CRM and project-management platform (PostgreSQL schema-per-tenant, Celery, Redis, WebSockets, React 19 + TypeScript).",
     ],
   },
   {
-    role: "Full Stack Engineer",
+    role: "AI Engineer",
     company: "AuraTek AI (formerly Horizon Digital Pakistan)",
     place: "Lahore, Pakistan (Hybrid)",
     period: "Nov 2023 - Present",
     points: [
-      "Built the AI Planning feature end to end, turning meeting transcripts and documents into project plans and development tickets via the OpenAI and Anthropic APIs.",
-      "Built a development-automation module that links tasks to GitHub repositories, runs CI checks and automates per-environment deployments.",
-      "Built a shared AI service layer and a multi-step document-generation workflow for client delivery documents.",
+      "Built AI features with Claude as the writer and OpenAI for embeddings and retrieval, with automatic fallback to OpenAI when Claude is unavailable.",
+      "Built a shared AI service layer that routes requests to OpenAI or Anthropic and logs token usage and cost for every call.",
+      "Built a multi-step document-generation workflow that drafts client delivery documents from live project data, running asynchronously with retries.",
+      "Improved AI output quality with system-prompt tuning, structured JSON output with fixed schemas, example-based prompting, validation with retries and human review.",
     ],
   },
   {
     role: "Front-End Developer",
     company: "Virtual Technologies",
-    place: "Remote",
+    place: "Lahore, Pakistan (On-site)",
     period: "2022 - 2023",
     points: [
       "Developed responsive, component-based React.js interfaces from design mockups for multiple client web applications.",
@@ -84,11 +90,111 @@ export type CaseStudy = {
 
 export const projects: CaseStudy[] = [
   {
+    slug: "planning-agent",
+    name: "Planning Agent (LOOP)",
+    short: "Codebase-aware AI agent that turns requirements into build-ready tickets",
+    category: "AI Agent",
+    role: "Built end to end (backend + frontend)",
+    period: "2026 - Present",
+    accent: "from-indigo-400 to-purple-500",
+    tags: ["Claude", "OpenAI", "RAG", "Embeddings", "Django", "React 19"],
+    overview:
+      "The Planning Agent turns a client requirement, plus the client's real GitHub codebase and documents, into a reviewed, dependency-ordered set of build-ready tickets. AI drafts every step and a human approves before anything is saved.",
+    problem:
+      "Turning a client requirement into a plan and build-ready tickets took long manual analysis, and plans often ignored what the existing codebase already did.",
+    responsibilities: [
+      "Built the module end to end across the Django backend and the React/TypeScript frontend.",
+      "Built codebase-aware planning: indexing linked GitHub repositories and documents for retrieval.",
+      "Built the planning chat that answers questions, discusses the plan and flags gaps.",
+      "Added the scope coverage and ticket consistency checks that run before tickets are sent to the board.",
+    ],
+    features: [
+      { title: "Knowledge Base (RAG)", text: "The client's repo is scanned and filtered, GPT-4o writes a code-overview document, and everything is indexed into an OpenAI Vector Store. The index is tied to the commit and reused until the code changes." },
+      { title: "5-section blueprint", text: "Business Context, Scope, Risks, Solution Architecture and Change Management are drafted in parallel, each grounded in retrieved code and documents." },
+      { title: "Skills picked by embeddings", text: "OpenAI embeddings rank versioned planning skills per section, so the planning method improves without a code release, at a fraction of a chat call's cost." },
+      { title: "Planning chat", text: "A chat that answers questions, discusses trade-offs and flags gaps before tickets are generated." },
+      { title: "Ticket generation", text: "Claude returns tickets as structured JSON with acceptance criteria, risk tier and agent/human mode, ordered data, backend, UI, then tests." },
+      { title: "Quality gates + human ship", text: "Scope coverage and ticket consistency checks run first; a person reviews, and exactly what was approved is saved, with no silent regeneration." },
+    ],
+    architecture: {
+      title: "Planning flow",
+      steps: ["Requirement + repos", "Knowledge Base (OpenAI)", "Draft blueprint (Claude)", "Clarify chat", "Generate tickets (JSON)", "Quality checks", "Human ships to board"],
+      notes: [
+        "Claude (Sonnet) is the writer for plan sections, overviews and tickets, at temperature 0.3 for consistent output.",
+        "OpenAI is the knowledge and search layer (embeddings, Vector Store, file_search) and the automatic fallback when Claude is unavailable.",
+        "Code owns the guardrails: the ticket JSON shape and dependency ordering, so a skill edit cannot break parsing.",
+      ],
+    },
+    challenges: [
+      { title: "Planning against real code", text: "A model that only sees the requirement guesses. Retrieval over the indexed repo grounds every section in what the code already does." },
+      { title: "Keeping cost down", text: "Embeddings for skill selection, index reuse per commit, incremental indexing and faster models where quality allows keep each run cheap." },
+      { title: "Trustworthy output", text: "Structured JSON, validation with retries, consistency checks and human approval stop bad AI output before it reaches the board." },
+    ],
+    stack: [
+      { group: "AI", items: ["Anthropic Claude (Sonnet)", "OpenAI GPT-4o", "text-embedding-3-small", "OpenAI Vector Stores", "file_search"] },
+      { group: "Backend", items: ["Python", "Django", "Django REST Framework", "Celery", "PostgreSQL"] },
+      { group: "Frontend", items: ["React 19", "TypeScript", "MUI", "TanStack Query"] },
+    ],
+    takeaways: [
+      "Grounding LLM output in real data with RAG.",
+      "Combining two AI vendors for quality, retrieval and resilience.",
+      "Keeping a human in the loop for client-facing AI work.",
+    ],
+  },
+  {
+    slug: "nocturne",
+    name: "Nocturne",
+    short: "Agentic pipeline that codes tickets, opens PRs, runs AI review and deploys",
+    category: "AI Automation",
+    role: "Worked on with the team",
+    period: "2026 - Present",
+    accent: "from-sky-400 to-indigo-500",
+    tags: ["AI Agents", "Cursor", "GitHub", "Strands Agents", "AWS"],
+    overview:
+      "Nocturne takes the tickets the Planning Agent ships and drives each one through code, pull request, AI review, CI fixes and deployment, with safety limits and a human handoff.",
+    problem:
+      "Moving planned tickets into code, pull requests, review and deployment needed constant manual handoffs between developers, reviewers and DevOps.",
+    responsibilities: [
+      "Built the Planning Agent that feeds Nocturne its tickets.",
+      "Contributed the GitHub service for file retrieval and the codebase context Nocturne uses.",
+    ],
+    features: [
+      { title: "Context-rich coding", text: "Each ticket goes to a Cursor cloud coding agent with a context pack: the LOOP plan, the repo's AGENTS.md and CLAUDE.md conventions, project documents and earlier tickets." },
+      { title: "Pull requests", text: "The coding agent opens a GitHub pull request for every ticket." },
+      { title: "AI review + CI loop", text: "AI review and GitHub Actions results send failures back to the same agent, capped at 12 fix rounds per ticket before a person takes over." },
+      { title: "Deterministic deploys", text: "Per-environment deploys and teardowns on AWS from each repo's committed deploy contract, with dedicated IAM roles." },
+      { title: "Cost and cleanup", text: "When a ticket ends its agent is released and the cost per ticket is recorded." },
+      { title: "Safe context", text: "Secrets are masked and the context pack only holds what the run's starter is allowed to see." },
+    ],
+    architecture: {
+      title: "Ticket flow",
+      steps: ["Planning Agent ships", "Cursor agent codes", "GitHub PR", "AI review + CI", "Deploy to AWS", "Release agent, record cost"],
+      notes: [
+        "Fixed code drives every step (code, review, fix, finish); AI only codes and reviews. The earlier LLM orchestrator was removed for predictability.",
+        "Safety caps: 12 review/fix rounds per ticket, 20 coding runs per PR, 3 hours of coding per ticket, then escalation to a person.",
+        "GitHub webhooks keep ticket status in sync with pull requests and CI.",
+      ],
+    },
+    challenges: [
+      { title: "Keeping an autonomous agent safe", text: "Round and time caps, human escalation, secret masking and permission-gated context keep the agent bounded." },
+      { title: "Predictable workflows", text: "Letting code control the workflow and AI do the creative work made results repeatable." },
+    ],
+    stack: [
+      { group: "Agents", items: ["Cursor cloud agents", "Strands Agents", "Anthropic Claude", "OpenAI"] },
+      { group: "Platform", items: ["Django", "Celery", "PostgreSQL", "GitHub App & webhooks", "GitHub Actions"] },
+      { group: "Cloud", items: ["AWS (IAM, S3)", "Docker"] },
+    ],
+    takeaways: [
+      "Designing guardrails for autonomous AI agents.",
+      "Connecting planning, coding, review and deployment into one pipeline.",
+    ],
+  },
+  {
     slug: "sunset",
     name: "Sunset",
     short: "Multi-tenant CRM & project-management SaaS with AI-assisted planning",
     category: "SaaS Platform",
-    role: "Lead Developer (full stack)",
+    role: "Full Stack & AI Developer",
     period: "Nov 2023 - Present",
     accent: "from-cyan-400 to-blue-500",
     tags: ["Django", "React 19", "PostgreSQL", "Multi-tenant", "AI"],
@@ -97,7 +203,7 @@ export const projects: CaseStudy[] = [
     problem:
       "Delivery teams were splitting their work across separate tools for sales, project tracking, time and invoicing. The goal was one platform that many organisations could use at the same time, with each organisation's data fully isolated and the whole system maintainable by a small engineering team.",
     responsibilities: [
-      "Lead developer, authoring the majority of commits across both the Django backend and the React/TypeScript frontend.",
+      "Built features across both the Django backend and the React/TypeScript frontend.",
       "Designed the multi-tenant data architecture and the service-layered backend structure used by every domain app.",
       "Built and maintained CRM, project-delivery, integration and AI features end to end, from data model to UI.",
       "Worked within enforced standards: feature-branch Git workflow, mandatory pull-request review and a 400-line-per-file limit.",
@@ -106,8 +212,8 @@ export const projects: CaseStudy[] = [
       { title: "Schema-per-tenant isolation", text: "Every organisation lives in its own PostgreSQL schema, resolved from the request subdomain, with shared data (organisations, domains, system users, audit log) kept in a public schema." },
       { title: "CRM suite", text: "Clients, contacts, opportunities on a Kanban pipeline, contracts, invoices and rate cards, connected to Xero for accounting." },
       { title: "Project delivery", text: "Projects, tasks, sprints, timesheets, milestones, bookings and time off, with role-based permissions throughout." },
-      { title: "AI-assisted planning", text: "A planning flow that turns meeting transcripts and project documents into structured plans and development-ready tickets, using the OpenAI and Anthropic APIs through a shared AI service layer." },
-      { title: "Development automation", text: "Project tasks link to GitHub repositories; the platform runs CI checks and automates per-environment deployments, driven by GitHub webhooks." },
+      { title: "AI Planning Agent", text: "A codebase-aware planning agent that turns client requirements, the real GitHub code and project documents into reviewed, dependency-ordered build tickets with Claude, OpenAI and RAG (see its own case study)." },
+      { title: "Nocturne dev automation", text: "Planned tickets go to Cursor coding agents, which open GitHub pull requests; AI review and CI-fix rounds run with safety caps, and deploys run per environment on AWS (see its own case study)." },
       { title: "Real-time & background work", text: "WebSocket updates through Django Channels, and Celery workers with Redis for scheduled and long-running jobs." },
     ],
     architecture: {

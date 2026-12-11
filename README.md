@@ -1,6 +1,6 @@
 # Usama Kaleem - Portfolio
 
-Personal portfolio and case studies of Usama Kaleem, AWS Certified Full Stack Engineer.
+Personal portfolio and case studies of Usama Kaleem, AI Engineer (AWS Certified).
 
 Built with Next.js 15 (static export), React 19, TypeScript and Tailwind CSS.
 
