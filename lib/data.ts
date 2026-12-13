@@ -1,15 +1,15 @@
 export const profile = {
   name: "Usama Kaleem",
-  title: "AI Engineer | AWS Certified",
+  title: "Full Stack | AI Engineer",
   tagline: "I build AI agents, LLM-powered automation and production SaaS platforms with Python, Django, React and TypeScript.",
   location: "Lahore, Pakistan",
   availability: "Open to on-site, hybrid and remote roles",
   email: "usamakaleem322@gmail.com",
   linkedin: "https://www.linkedin.com/in/usama-kaleem-318396240",
-  cv: "/Usama_Kaleem_AI_Engineer_CV.pdf",
+  cv: "/Usama_Kaleem_Full_Stack_AI_Engineer_CV.pdf",
   about: [
-    "I'm an AI Engineer with 4 years of experience building production AI agents, LLM-powered automation and multi-tenant SaaS platforms with Python, Django, React and TypeScript on AWS.",
-    "I built Sunset's codebase-aware Planning Agent, which turns client requirements into reviewed, dependency-ordered build tickets with Claude, OpenAI and RAG, and worked on Nocturne, an agentic pipeline that codes those tickets, opens GitHub pull requests, runs AI review and deploys to AWS.",
+    "I'm a Full Stack and AI Engineer with 4 years of experience building production AI agents, LLM-powered automation and multi-tenant SaaS platforms with Python, Django, React and TypeScript on AWS.",
+    "I built the first version of Sunset's codebase-aware Planning module and its planning conversation, which turn client requirements into reviewed, dependency-ordered build tickets with Claude, OpenAI and RAG. I also built the AI Companion, an in-app assistant that can only change a record after the user confirms, and worked on Nocturne, an agentic pipeline that codes those tickets, opens GitHub pull requests, runs AI review and deploys to AWS.",
     "Across my roles with Australian clients I've also built a CRM and project-management platform, a workforce roster system for a mining operator, a task-governance platform with Entra ID SSO and HR systems.",
   ],
   stats: [
@@ -23,7 +23,7 @@ export const profile = {
 export const skills = [
   { group: "AI & LLMs", items: ["Anthropic Claude API (Sonnet)", "OpenAI API (GPT-4o)", "Embeddings", "OpenAI Vector Stores", "RAG", "Structured JSON output", "Prompt engineering"] },
   { group: "Agents & Automation", items: ["AI agents", "Strands Agents", "Cursor cloud agents", "AI gateway (routing, fallback, cost logging)", "GitHub App & webhooks"] },
-  { group: "Backend", items: ["Python", "Django", "Django REST Framework", "Django Channels", "Celery", "Node.js"] },
+  { group: "Backend", items: ["Python", "Django", "Django REST Framework", "Django Channels", "Celery"] },
   { group: "Frontend & Mobile", items: ["React 19", "Next.js 15", "TypeScript", "React Native", "TanStack Query", "Redux Toolkit", "MUI", "Tailwind CSS"] },
   { group: "Data", items: ["PostgreSQL", "django-tenants", "MySQL", "MongoDB", "Redis", "Prisma"] },
   { group: "Cloud & DevOps", items: ["AWS (EC2, S3, IAM)", "Docker", "Nginx", "Gunicorn", "CI/CD", "GitHub Webhooks"] },
@@ -33,14 +33,16 @@ export const skills = [
 
 export const experience = [
   {
-    role: "AI Software Engineer",
+    role: "Full Stack & AI Engineer",
     company: "Horizon Digital",
     place: "Perth, Australia (Remote)",
     period: "Nov 2023 - Present",
     points: [
       "Built the Planning Agent (LOOP) end to end in Django and React: it drafts a 5-section project blueprint, asks clarifying questions and generates build-ready tickets with acceptance criteria, dependency order and risk tier.",
       "Made planning codebase-aware: GitHub repositories and client documents are indexed into an OpenAI vector store and searched with file_search (RAG), so the AI plans against the real code.",
-      "Added AI quality gates before tickets reach the board: a scope coverage check, a ticket consistency check and a planning chat that answers questions and flags gaps.",
+      "Built the planning conversation: the chat answers questions and flags gaps, then drafts the blueprint and tickets. Added plan version history, loop/board sync and suggested updates to dependent tickets after a refine.",
+      "Added AI quality gates before tickets reach the board: a scope coverage check and a ticket consistency check.",
+      "Built the AI Companion, an in-app assistant that reads records through permission-checked tools and proposes one change at a time. Changes apply only after the user confirms, enforced on the server: single use, 10-minute expiry and no transcript stored.",
       "Worked on Nocturne, the dev-automation agent that takes planned tickets through coding, pull requests, AI review and deployment; contributed the GitHub service for file retrieval and the codebase context it uses.",
       "Built core features of Sunset, a multi-tenant SaaS CRM and project-management platform (PostgreSQL schema-per-tenant, Celery, Redis, WebSockets, React 19 + TypeScript).",
     ],
@@ -105,7 +107,8 @@ export const projects: CaseStudy[] = [
     responsibilities: [
       "Built the module end to end across the Django backend and the React/TypeScript frontend.",
       "Built codebase-aware planning: indexing linked GitHub repositories and documents for retrieval.",
-      "Built the planning chat that answers questions, discusses the plan and flags gaps.",
+      "Built the planning conversation: it answers questions, discusses the plan, flags gaps, then drafts the blueprint and tickets.",
+      "Added plan version history, loop/board sync and suggested updates to dependent tickets after a refine.",
       "Added the scope coverage and ticket consistency checks that run before tickets are sent to the board.",
     ],
     features: [

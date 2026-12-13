@@ -4,11 +4,11 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Usama Kaleem | AI Engineer | AWS Certified",
+  title: "Usama Kaleem | Full Stack | AI Engineer",
   description:
-    "Portfolio and case studies of Usama Kaleem, an AI Engineer building AI agents, LLM-powered automation and SaaS platforms with Python, Django, React and TypeScript.",
+    "Portfolio and case studies of Usama Kaleem, a Full Stack and AI Engineer building AI agents, LLM-powered automation and SaaS platforms with Python, Django, React and TypeScript.",
   openGraph: {
-    title: "Usama Kaleem | AI Engineer | AWS Certified",
+    title: "Usama Kaleem | Full Stack | AI Engineer",
     description: "Portfolio and case studies: multi-tenant SaaS, enterprise platforms and AI-powered features.",
     type: "website",
   },
