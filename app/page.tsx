@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Mail, MapPin, Download, Briefcase } from "lucide-react";
 import { profile, projects, experience, skills } from "@/lib/data";
 import SectionTitle from "@/components/SectionTitle";
+import GitHubActivity from "@/components/GitHubActivity";
 
 function LinkedinIcon() {
   return (
@@ -117,6 +118,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <GitHubActivity />
 
       <section id="skills" className="scroll-mt-20 border-y border-white/5 bg-white/[0.015]">
         <div className="mx-auto max-w-6xl px-6 py-24">
